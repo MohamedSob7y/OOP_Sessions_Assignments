@@ -1,0 +1,4 @@
+https://exercism.org/tracks/csharp/exercises [C# Practice Site]
+
+https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/enum [Enum Microsoft Doc]
+
