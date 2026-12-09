@@ -15,6 +15,16 @@ namespace TestClassLibrary
             //Dll is Extention of File IL After Build [Compilation Time] 
             //Class Library is Non Excutable File just For Build this File احوله الى Il Not Machine Code 
             //لو فى Common Code لاكتر من Project =>Make Class Library Conatin This Code والباقى بيستخدموا الكود عن طريق Reference Il File From This 
+
+
+            #region Access Modifier
+            //Private    - Private Protected - Protected- internal - Protected internal - public 
+            //Private is Accessible inside Scope only 
+            //public is accible any where
+            //internal is Accessible inside Scope and OutsideScope for the Same Project
+
+
+            #endregion
         }
     }
 }
